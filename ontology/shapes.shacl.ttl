@@ -1,0 +1,19 @@
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix poiesis: <https://qualia.poiesis.org/ontology#> .
+@prefix story: <https://qualia.poiesis.org/story#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://qualia.poiesis.org/entities/webizen-epoch-corridor-navigator#StructureShape> a sh:NodeShape ;
+    sh:targetNode <https://qualia.poiesis.org/entities/webizen-epoch-corridor-navigator> ;
+    sh:property [ sh:path poiesis:hasPlantingSocket ; sh:minCount 1 ] ;
+    sh:property [ sh:path poiesis:hasStockingSocket ; sh:minCount 1 ] ;
+    sh:property [ sh:path poiesis:curbMassKg ; sh:minCount 1 ; sh:datatype xsd:decimal ] .
+
+<https://qualia.poiesis.org/entities/webizen-epoch-corridor-navigator#StoryCapsuleShape> a sh:NodeShape ;
+    sh:targetClass story:StoryCapsule ;
+    sh:property [ sh:path story:w3cListArchiveURI ; sh:minCount 1 ] ;
+    sh:property [ sh:path story:standardsWorkingGroup ; sh:minCount 1 ] ;
+    sh:property [ sh:path story:civicsMilestone ; sh:minCount 1 ] ;
+    sh:property [ sh:path story:epochYear ; sh:minCount 1 ] ;
+    sh:property [ sh:path story:anchoredAtRepoSlug ; sh:minCount 1 ] ;
+    sh:property [ sh:path story:anchoredAtGtopSocket ; sh:minCount 1 ] .

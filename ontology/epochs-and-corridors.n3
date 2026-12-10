@@ -1,0 +1,1117 @@
+@prefix epoch: <https://qualia.poiesis.org/epoch#> .
+@prefix route: <https://qualia.poiesis.org/route#> .
+@prefix story: <https://qualia.poiesis.org/story#> .
+@prefix poiesis: <https://qualia.poiesis.org/ontology#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+# Public HistoricalEpochClock, corridor graph, and Story Capsule schema.
+# No private itinerary, no residential coordinate, no place-identifier export.
+
+epoch:HistoricalEpochClock a rdfs:Class .
+epoch:HistoricalEpochYear a rdfs:Class .
+epoch:SeasonWindow a rdfs:Class .
+epoch:EraVehicle a rdfs:Class .
+epoch:Companion a rdfs:Class .
+route:Biome a rdfs:Class .
+route:HighwayCorridor a rdfs:Class .
+route:ShowgroundPrecinct a rdfs:Class .
+route:CivicLandmark a rdfs:Class .
+story:StoryCapsule a rdfs:Class .
+story:w3cListArchiveURI a rdf:Property .
+story:standardsWorkingGroup a rdf:Property .
+story:civicsMilestone a rdf:Property .
+story:epochYear a rdf:Property .
+story:anchoredAtRepoSlug a rdf:Property .
+story:anchoredAtGtopSocket a rdf:Property .
+
+<https://qualia.poiesis.org/epoch/HistoricalEpochClock> a epoch:HistoricalEpochClock ;
+    dct:title "HistoricalEpochClock" ;
+    epoch:validFromYear 2013 ;
+    epoch:validToYear 2026 ;
+    epoch:tick "calendar_year" ;
+    epoch:indexedBy <https://qualia.poiesis.org/entities/webizen-epoch-corridor-navigator> ;
+    epoch:bindsFleetMember <https://qualia.poiesis.org/entities/peugeot-306-cabriolet-red> , <https://qualia.poiesis.org/entities/subaru-liberty-wagon-1996-white> , <https://qualia.poiesis.org/entities/volvo-xc70-2006-grey> , <https://qualia.poiesis.org/entities/audi-a4-avant-2009-silver> , <did:q42:companion:buddy> .
+
+<https://qualia.poiesis.org/epoch/year-2013> a epoch:HistoricalEpochYear ;
+    epoch:year 2013 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/HistoricalEpochClock> ;
+    epoch:hasSeason <https://qualia.poiesis.org/epoch/year-2013-summer> , <https://qualia.poiesis.org/epoch/year-2013-autumn> , <https://qualia.poiesis.org/epoch/year-2013-winter> , <https://qualia.poiesis.org/epoch/year-2013-spring> ;
+    epoch:nextYear <https://qualia.poiesis.org/epoch/year-2014> .
+
+<https://qualia.poiesis.org/epoch/year-2013-summer> a epoch:SeasonWindow ;
+    epoch:seasonName "summer" ;
+    epoch:epochYear 2013 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2013> .
+
+<https://qualia.poiesis.org/epoch/year-2013-autumn> a epoch:SeasonWindow ;
+    epoch:seasonName "autumn" ;
+    epoch:epochYear 2013 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2013> .
+
+<https://qualia.poiesis.org/epoch/year-2013-winter> a epoch:SeasonWindow ;
+    epoch:seasonName "winter" ;
+    epoch:epochYear 2013 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2013> .
+
+<https://qualia.poiesis.org/epoch/year-2013-spring> a epoch:SeasonWindow ;
+    epoch:seasonName "spring" ;
+    epoch:epochYear 2013 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2013> .
+
+<https://qualia.poiesis.org/epoch/year-2014> a epoch:HistoricalEpochYear ;
+    epoch:year 2014 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/HistoricalEpochClock> ;
+    epoch:hasSeason <https://qualia.poiesis.org/epoch/year-2014-summer> , <https://qualia.poiesis.org/epoch/year-2014-autumn> , <https://qualia.poiesis.org/epoch/year-2014-winter> , <https://qualia.poiesis.org/epoch/year-2014-spring> ;
+    epoch:nextYear <https://qualia.poiesis.org/epoch/year-2015> .
+
+<https://qualia.poiesis.org/epoch/year-2014-summer> a epoch:SeasonWindow ;
+    epoch:seasonName "summer" ;
+    epoch:epochYear 2014 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2014> .
+
+<https://qualia.poiesis.org/epoch/year-2014-autumn> a epoch:SeasonWindow ;
+    epoch:seasonName "autumn" ;
+    epoch:epochYear 2014 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2014> .
+
+<https://qualia.poiesis.org/epoch/year-2014-winter> a epoch:SeasonWindow ;
+    epoch:seasonName "winter" ;
+    epoch:epochYear 2014 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2014> .
+
+<https://qualia.poiesis.org/epoch/year-2014-spring> a epoch:SeasonWindow ;
+    epoch:seasonName "spring" ;
+    epoch:epochYear 2014 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2014> .
+
+<https://qualia.poiesis.org/epoch/year-2015> a epoch:HistoricalEpochYear ;
+    epoch:year 2015 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/HistoricalEpochClock> ;
+    epoch:hasSeason <https://qualia.poiesis.org/epoch/year-2015-summer> , <https://qualia.poiesis.org/epoch/year-2015-autumn> , <https://qualia.poiesis.org/epoch/year-2015-winter> , <https://qualia.poiesis.org/epoch/year-2015-spring> ;
+    epoch:nextYear <https://qualia.poiesis.org/epoch/year-2016> .
+
+<https://qualia.poiesis.org/epoch/year-2015-summer> a epoch:SeasonWindow ;
+    epoch:seasonName "summer" ;
+    epoch:epochYear 2015 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2015> .
+
+<https://qualia.poiesis.org/epoch/year-2015-autumn> a epoch:SeasonWindow ;
+    epoch:seasonName "autumn" ;
+    epoch:epochYear 2015 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2015> .
+
+<https://qualia.poiesis.org/epoch/year-2015-winter> a epoch:SeasonWindow ;
+    epoch:seasonName "winter" ;
+    epoch:epochYear 2015 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2015> .
+
+<https://qualia.poiesis.org/epoch/year-2015-spring> a epoch:SeasonWindow ;
+    epoch:seasonName "spring" ;
+    epoch:epochYear 2015 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2015> .
+
+<https://qualia.poiesis.org/epoch/year-2016> a epoch:HistoricalEpochYear ;
+    epoch:year 2016 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/HistoricalEpochClock> ;
+    epoch:hasSeason <https://qualia.poiesis.org/epoch/year-2016-summer> , <https://qualia.poiesis.org/epoch/year-2016-autumn> , <https://qualia.poiesis.org/epoch/year-2016-winter> , <https://qualia.poiesis.org/epoch/year-2016-spring> ;
+    epoch:nextYear <https://qualia.poiesis.org/epoch/year-2017> .
+
+<https://qualia.poiesis.org/epoch/year-2016-summer> a epoch:SeasonWindow ;
+    epoch:seasonName "summer" ;
+    epoch:epochYear 2016 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2016> .
+
+<https://qualia.poiesis.org/epoch/year-2016-autumn> a epoch:SeasonWindow ;
+    epoch:seasonName "autumn" ;
+    epoch:epochYear 2016 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2016> .
+
+<https://qualia.poiesis.org/epoch/year-2016-winter> a epoch:SeasonWindow ;
+    epoch:seasonName "winter" ;
+    epoch:epochYear 2016 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2016> .
+
+<https://qualia.poiesis.org/epoch/year-2016-spring> a epoch:SeasonWindow ;
+    epoch:seasonName "spring" ;
+    epoch:epochYear 2016 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2016> .
+
+<https://qualia.poiesis.org/epoch/year-2017> a epoch:HistoricalEpochYear ;
+    epoch:year 2017 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/HistoricalEpochClock> ;
+    epoch:hasSeason <https://qualia.poiesis.org/epoch/year-2017-summer> , <https://qualia.poiesis.org/epoch/year-2017-autumn> , <https://qualia.poiesis.org/epoch/year-2017-winter> , <https://qualia.poiesis.org/epoch/year-2017-spring> ;
+    epoch:nextYear <https://qualia.poiesis.org/epoch/year-2018> .
+
+<https://qualia.poiesis.org/epoch/year-2017-summer> a epoch:SeasonWindow ;
+    epoch:seasonName "summer" ;
+    epoch:epochYear 2017 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2017> .
+
+<https://qualia.poiesis.org/epoch/year-2017-autumn> a epoch:SeasonWindow ;
+    epoch:seasonName "autumn" ;
+    epoch:epochYear 2017 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2017> .
+
+<https://qualia.poiesis.org/epoch/year-2017-winter> a epoch:SeasonWindow ;
+    epoch:seasonName "winter" ;
+    epoch:epochYear 2017 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2017> .
+
+<https://qualia.poiesis.org/epoch/year-2017-spring> a epoch:SeasonWindow ;
+    epoch:seasonName "spring" ;
+    epoch:epochYear 2017 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2017> .
+
+<https://qualia.poiesis.org/epoch/year-2018> a epoch:HistoricalEpochYear ;
+    epoch:year 2018 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/HistoricalEpochClock> ;
+    epoch:hasSeason <https://qualia.poiesis.org/epoch/year-2018-summer> , <https://qualia.poiesis.org/epoch/year-2018-autumn> , <https://qualia.poiesis.org/epoch/year-2018-winter> , <https://qualia.poiesis.org/epoch/year-2018-spring> ;
+    epoch:nextYear <https://qualia.poiesis.org/epoch/year-2019> .
+
+<https://qualia.poiesis.org/epoch/year-2018-summer> a epoch:SeasonWindow ;
+    epoch:seasonName "summer" ;
+    epoch:epochYear 2018 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2018> .
+
+<https://qualia.poiesis.org/epoch/year-2018-autumn> a epoch:SeasonWindow ;
+    epoch:seasonName "autumn" ;
+    epoch:epochYear 2018 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2018> .
+
+<https://qualia.poiesis.org/epoch/year-2018-winter> a epoch:SeasonWindow ;
+    epoch:seasonName "winter" ;
+    epoch:epochYear 2018 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2018> .
+
+<https://qualia.poiesis.org/epoch/year-2018-spring> a epoch:SeasonWindow ;
+    epoch:seasonName "spring" ;
+    epoch:epochYear 2018 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2018> .
+
+<https://qualia.poiesis.org/epoch/year-2019> a epoch:HistoricalEpochYear ;
+    epoch:year 2019 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/HistoricalEpochClock> ;
+    epoch:hasSeason <https://qualia.poiesis.org/epoch/year-2019-summer> , <https://qualia.poiesis.org/epoch/year-2019-autumn> , <https://qualia.poiesis.org/epoch/year-2019-winter> , <https://qualia.poiesis.org/epoch/year-2019-spring> ;
+    epoch:nextYear <https://qualia.poiesis.org/epoch/year-2020> .
+
+<https://qualia.poiesis.org/epoch/year-2019-summer> a epoch:SeasonWindow ;
+    epoch:seasonName "summer" ;
+    epoch:epochYear 2019 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2019> .
+
+<https://qualia.poiesis.org/epoch/year-2019-autumn> a epoch:SeasonWindow ;
+    epoch:seasonName "autumn" ;
+    epoch:epochYear 2019 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2019> .
+
+<https://qualia.poiesis.org/epoch/year-2019-winter> a epoch:SeasonWindow ;
+    epoch:seasonName "winter" ;
+    epoch:epochYear 2019 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2019> .
+
+<https://qualia.poiesis.org/epoch/year-2019-spring> a epoch:SeasonWindow ;
+    epoch:seasonName "spring" ;
+    epoch:epochYear 2019 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2019> .
+
+<https://qualia.poiesis.org/epoch/year-2020> a epoch:HistoricalEpochYear ;
+    epoch:year 2020 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/HistoricalEpochClock> ;
+    epoch:hasSeason <https://qualia.poiesis.org/epoch/year-2020-summer> , <https://qualia.poiesis.org/epoch/year-2020-autumn> , <https://qualia.poiesis.org/epoch/year-2020-winter> , <https://qualia.poiesis.org/epoch/year-2020-spring> ;
+    epoch:nextYear <https://qualia.poiesis.org/epoch/year-2021> .
+
+<https://qualia.poiesis.org/epoch/year-2020-summer> a epoch:SeasonWindow ;
+    epoch:seasonName "summer" ;
+    epoch:epochYear 2020 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2020> .
+
+<https://qualia.poiesis.org/epoch/year-2020-autumn> a epoch:SeasonWindow ;
+    epoch:seasonName "autumn" ;
+    epoch:epochYear 2020 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2020> .
+
+<https://qualia.poiesis.org/epoch/year-2020-winter> a epoch:SeasonWindow ;
+    epoch:seasonName "winter" ;
+    epoch:epochYear 2020 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2020> .
+
+<https://qualia.poiesis.org/epoch/year-2020-spring> a epoch:SeasonWindow ;
+    epoch:seasonName "spring" ;
+    epoch:epochYear 2020 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2020> .
+
+<https://qualia.poiesis.org/epoch/year-2021> a epoch:HistoricalEpochYear ;
+    epoch:year 2021 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/HistoricalEpochClock> ;
+    epoch:hasSeason <https://qualia.poiesis.org/epoch/year-2021-summer> , <https://qualia.poiesis.org/epoch/year-2021-autumn> , <https://qualia.poiesis.org/epoch/year-2021-winter> , <https://qualia.poiesis.org/epoch/year-2021-spring> ;
+    epoch:nextYear <https://qualia.poiesis.org/epoch/year-2022> .
+
+<https://qualia.poiesis.org/epoch/year-2021-summer> a epoch:SeasonWindow ;
+    epoch:seasonName "summer" ;
+    epoch:epochYear 2021 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2021> .
+
+<https://qualia.poiesis.org/epoch/year-2021-autumn> a epoch:SeasonWindow ;
+    epoch:seasonName "autumn" ;
+    epoch:epochYear 2021 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2021> .
+
+<https://qualia.poiesis.org/epoch/year-2021-winter> a epoch:SeasonWindow ;
+    epoch:seasonName "winter" ;
+    epoch:epochYear 2021 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2021> .
+
+<https://qualia.poiesis.org/epoch/year-2021-spring> a epoch:SeasonWindow ;
+    epoch:seasonName "spring" ;
+    epoch:epochYear 2021 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2021> .
+
+<https://qualia.poiesis.org/epoch/year-2022> a epoch:HistoricalEpochYear ;
+    epoch:year 2022 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/HistoricalEpochClock> ;
+    epoch:hasSeason <https://qualia.poiesis.org/epoch/year-2022-summer> , <https://qualia.poiesis.org/epoch/year-2022-autumn> , <https://qualia.poiesis.org/epoch/year-2022-winter> , <https://qualia.poiesis.org/epoch/year-2022-spring> ;
+    epoch:nextYear <https://qualia.poiesis.org/epoch/year-2023> .
+
+<https://qualia.poiesis.org/epoch/year-2022-summer> a epoch:SeasonWindow ;
+    epoch:seasonName "summer" ;
+    epoch:epochYear 2022 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2022> .
+
+<https://qualia.poiesis.org/epoch/year-2022-autumn> a epoch:SeasonWindow ;
+    epoch:seasonName "autumn" ;
+    epoch:epochYear 2022 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2022> .
+
+<https://qualia.poiesis.org/epoch/year-2022-winter> a epoch:SeasonWindow ;
+    epoch:seasonName "winter" ;
+    epoch:epochYear 2022 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2022> .
+
+<https://qualia.poiesis.org/epoch/year-2022-spring> a epoch:SeasonWindow ;
+    epoch:seasonName "spring" ;
+    epoch:epochYear 2022 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2022> .
+
+<https://qualia.poiesis.org/epoch/year-2023> a epoch:HistoricalEpochYear ;
+    epoch:year 2023 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/HistoricalEpochClock> ;
+    epoch:hasSeason <https://qualia.poiesis.org/epoch/year-2023-summer> , <https://qualia.poiesis.org/epoch/year-2023-autumn> , <https://qualia.poiesis.org/epoch/year-2023-winter> , <https://qualia.poiesis.org/epoch/year-2023-spring> ;
+    epoch:nextYear <https://qualia.poiesis.org/epoch/year-2024> .
+
+<https://qualia.poiesis.org/epoch/year-2023-summer> a epoch:SeasonWindow ;
+    epoch:seasonName "summer" ;
+    epoch:epochYear 2023 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2023> .
+
+<https://qualia.poiesis.org/epoch/year-2023-autumn> a epoch:SeasonWindow ;
+    epoch:seasonName "autumn" ;
+    epoch:epochYear 2023 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2023> .
+
+<https://qualia.poiesis.org/epoch/year-2023-winter> a epoch:SeasonWindow ;
+    epoch:seasonName "winter" ;
+    epoch:epochYear 2023 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2023> .
+
+<https://qualia.poiesis.org/epoch/year-2023-spring> a epoch:SeasonWindow ;
+    epoch:seasonName "spring" ;
+    epoch:epochYear 2023 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2023> .
+
+<https://qualia.poiesis.org/epoch/year-2024> a epoch:HistoricalEpochYear ;
+    epoch:year 2024 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/HistoricalEpochClock> ;
+    epoch:hasSeason <https://qualia.poiesis.org/epoch/year-2024-summer> , <https://qualia.poiesis.org/epoch/year-2024-autumn> , <https://qualia.poiesis.org/epoch/year-2024-winter> , <https://qualia.poiesis.org/epoch/year-2024-spring> ;
+    epoch:nextYear <https://qualia.poiesis.org/epoch/year-2025> .
+
+<https://qualia.poiesis.org/epoch/year-2024-summer> a epoch:SeasonWindow ;
+    epoch:seasonName "summer" ;
+    epoch:epochYear 2024 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2024> .
+
+<https://qualia.poiesis.org/epoch/year-2024-autumn> a epoch:SeasonWindow ;
+    epoch:seasonName "autumn" ;
+    epoch:epochYear 2024 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2024> .
+
+<https://qualia.poiesis.org/epoch/year-2024-winter> a epoch:SeasonWindow ;
+    epoch:seasonName "winter" ;
+    epoch:epochYear 2024 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2024> .
+
+<https://qualia.poiesis.org/epoch/year-2024-spring> a epoch:SeasonWindow ;
+    epoch:seasonName "spring" ;
+    epoch:epochYear 2024 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2024> .
+
+<https://qualia.poiesis.org/epoch/year-2025> a epoch:HistoricalEpochYear ;
+    epoch:year 2025 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/HistoricalEpochClock> ;
+    epoch:hasSeason <https://qualia.poiesis.org/epoch/year-2025-summer> , <https://qualia.poiesis.org/epoch/year-2025-autumn> , <https://qualia.poiesis.org/epoch/year-2025-winter> , <https://qualia.poiesis.org/epoch/year-2025-spring> ;
+    epoch:nextYear <https://qualia.poiesis.org/epoch/year-2026> .
+
+<https://qualia.poiesis.org/epoch/year-2025-summer> a epoch:SeasonWindow ;
+    epoch:seasonName "summer" ;
+    epoch:epochYear 2025 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2025> .
+
+<https://qualia.poiesis.org/epoch/year-2025-autumn> a epoch:SeasonWindow ;
+    epoch:seasonName "autumn" ;
+    epoch:epochYear 2025 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2025> .
+
+<https://qualia.poiesis.org/epoch/year-2025-winter> a epoch:SeasonWindow ;
+    epoch:seasonName "winter" ;
+    epoch:epochYear 2025 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2025> .
+
+<https://qualia.poiesis.org/epoch/year-2025-spring> a epoch:SeasonWindow ;
+    epoch:seasonName "spring" ;
+    epoch:epochYear 2025 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2025> .
+
+<https://qualia.poiesis.org/epoch/year-2026> a epoch:HistoricalEpochYear ;
+    epoch:year 2026 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/HistoricalEpochClock> ;
+    epoch:hasSeason <https://qualia.poiesis.org/epoch/year-2026-summer> , <https://qualia.poiesis.org/epoch/year-2026-autumn> , <https://qualia.poiesis.org/epoch/year-2026-winter> , <https://qualia.poiesis.org/epoch/year-2026-spring> .
+
+<https://qualia.poiesis.org/epoch/year-2026-summer> a epoch:SeasonWindow ;
+    epoch:seasonName "summer" ;
+    epoch:epochYear 2026 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2026> .
+
+<https://qualia.poiesis.org/epoch/year-2026-autumn> a epoch:SeasonWindow ;
+    epoch:seasonName "autumn" ;
+    epoch:epochYear 2026 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2026> .
+
+<https://qualia.poiesis.org/epoch/year-2026-winter> a epoch:SeasonWindow ;
+    epoch:seasonName "winter" ;
+    epoch:epochYear 2026 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2026> .
+
+<https://qualia.poiesis.org/epoch/year-2026-spring> a epoch:SeasonWindow ;
+    epoch:seasonName "spring" ;
+    epoch:epochYear 2026 ;
+    epoch:memberOf <https://qualia.poiesis.org/epoch/year-2026> .
+
+<https://qualia.poiesis.org/entities/peugeot-306-cabriolet-red> a epoch:EraVehicle ;
+    epoch:repoSlug "peugeot-306-cabriolet-red" ;
+    epoch:fleetRole "open_air_tablelands_and_coast" ;
+    epoch:boundToClock <https://qualia.poiesis.org/epoch/HistoricalEpochClock> ;
+    epoch:travelsWith <did:q42:companion:buddy> .
+
+<https://qualia.poiesis.org/entities/subaru-liberty-wagon-1996-white> a epoch:EraVehicle ;
+    epoch:repoSlug "subaru-liberty-wagon-1996-white" ;
+    epoch:fleetRole "enclosed_highway_wagon" ;
+    epoch:boundToClock <https://qualia.poiesis.org/epoch/HistoricalEpochClock> ;
+    epoch:travelsWith <did:q42:companion:buddy> .
+
+<https://qualia.poiesis.org/entities/volvo-xc70-2006-grey> a epoch:EraVehicle ;
+    epoch:repoSlug "volvo-xc70-2006-grey" ;
+    epoch:fleetRole "high_country_and_snow_line" ;
+    epoch:boundToClock <https://qualia.poiesis.org/epoch/HistoricalEpochClock> ;
+    epoch:travelsWith <did:q42:companion:buddy> .
+
+<https://qualia.poiesis.org/entities/audi-a4-avant-2009-silver> a epoch:EraVehicle ;
+    epoch:repoSlug "audi-a4-avant-2009-silver" ;
+    epoch:fleetRole "later_epoch_interstate" ;
+    epoch:boundToClock <https://qualia.poiesis.org/epoch/HistoricalEpochClock> ;
+    epoch:travelsWith <did:q42:companion:buddy> .
+
+<did:q42:companion:buddy> a epoch:Companion ;
+    epoch:repoSlug "canis-lupus-familiaris-border-collie" ;
+    epoch:boundToClock <https://qualia.poiesis.org/epoch/HistoricalEpochClock> ;
+    epoch:travelsWith <https://qualia.poiesis.org/entities/peugeot-306-cabriolet-red> , <https://qualia.poiesis.org/entities/subaru-liberty-wagon-1996-white> , <https://qualia.poiesis.org/entities/volvo-xc70-2006-grey> , <https://qualia.poiesis.org/entities/audi-a4-avant-2009-silver> .
+
+<https://qualia.poiesis.org/route/biome/canberra-basin-temperate-woodland> a route:Biome ;
+    dct:title "Canberra basin temperate grassy woodland" ;
+    route:terrainSlug "canberra-basin-terrain" ;
+    route:waterSlug "lake-burley-griffin-water" ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/route/biome/snowy-high-country-alpine> a route:Biome ;
+    dct:title "Snowy Mountains high country" ;
+    route:terrainSlug "snowy-high-country-terrain" ;
+    route:waterSlug "alpine-boulder-river" ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/route/biome/fnq-daintree-wet-tropics> a route:Biome ;
+    dct:title "Far North Queensland Daintree and coral coast" ;
+    route:terrainSlug "fnq-daintree-coral-terrain" ;
+    route:waterSlug "coral-sea-lagoon-estuary" ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/route/biome/seq-noosa-wallum> a route:Biome ;
+    dct:title "South East Queensland Noosa wallum" ;
+    route:terrainSlug "seq-noosa-wallum-terrain" ;
+    route:waterSlug "subtropical-tidal-estuary" ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/route/biome/northern-rivers-caldera> a route:Biome ;
+    dct:title "Northern Rivers volcanic caldera" ;
+    route:terrainSlug "northern-rivers-caldera-terrain" ;
+    route:waterSlug "wilsons-brunswick-river" ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/route/biome/sydney-sandstone-harbour-coast> a route:Biome ;
+    dct:title "Sydney sandstone harbour coast" ;
+    route:terrainSlug "sandstone-harbour-coast-terrain" ;
+    route:waterSlug "harbour-tasman-swell" ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/route/biome/nullarbor-bunda-karri-coast> a route:Biome ;
+    dct:title "Nullarbor, Bunda Cliffs, and Karri coast" ;
+    route:terrainSlug "nullarbor-bunda-karri-terrain" ;
+    route:waterSlug "southern-ocean-cliff-surf" ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/corridor-northbourne-commonwealth-axis> a route:HighwayCorridor ;
+    dct:title "Northbourne Avenue and Commonwealth Avenue axis" ;
+    route:routeNumber "urban-axis" ;
+    route:crossesBiome <https://qualia.poiesis.org/route/biome/canberra-basin-temperate-woodland> ;
+    route:nextCorridor <https://qualia.poiesis.org/entities/corridor-barton-highway-a25> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/corridor-barton-highway-a25> a route:HighwayCorridor ;
+    dct:title "Barton Highway" ;
+    route:routeNumber "A25" ;
+    route:crossesBiome <https://qualia.poiesis.org/route/biome/canberra-basin-temperate-woodland> ;
+    route:nextCorridor <https://qualia.poiesis.org/entities/corridor-federal-highway-m23> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/corridor-federal-highway-m23> a route:HighwayCorridor ;
+    dct:title "Federal Highway" ;
+    route:routeNumber "M23" ;
+    route:crossesBiome <https://qualia.poiesis.org/route/biome/canberra-basin-temperate-woodland> ;
+    route:nextCorridor <https://qualia.poiesis.org/entities/corridor-kings-highway-b52> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/corridor-kings-highway-b52> a route:HighwayCorridor ;
+    dct:title "Kings Highway" ;
+    route:routeNumber "B52" ;
+    route:crossesBiome <https://qualia.poiesis.org/route/biome/canberra-basin-temperate-woodland> ;
+    route:nextCorridor <https://qualia.poiesis.org/entities/corridor-monaro-highway-b23> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/corridor-monaro-highway-b23> a route:HighwayCorridor ;
+    dct:title "Monaro Highway" ;
+    route:routeNumber "B23" ;
+    route:crossesBiome <https://qualia.poiesis.org/route/biome/snowy-high-country-alpine> ;
+    route:nextCorridor <https://qualia.poiesis.org/entities/corridor-snowy-mountains-highway-b72> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/corridor-snowy-mountains-highway-b72> a route:HighwayCorridor ;
+    dct:title "Snowy Mountains Highway" ;
+    route:routeNumber "B72" ;
+    route:crossesBiome <https://qualia.poiesis.org/route/biome/snowy-high-country-alpine> ;
+    route:nextCorridor <https://qualia.poiesis.org/entities/corridor-hume-highway-m31> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/corridor-hume-highway-m31> a route:HighwayCorridor ;
+    dct:title "Hume Highway" ;
+    route:routeNumber "M31" ;
+    route:crossesBiome <https://qualia.poiesis.org/route/biome/canberra-basin-temperate-woodland> ;
+    route:nextCorridor <https://qualia.poiesis.org/entities/corridor-olympic-highway-a41> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/corridor-olympic-highway-a41> a route:HighwayCorridor ;
+    dct:title "Olympic Highway" ;
+    route:routeNumber "A41" ;
+    route:crossesBiome <https://qualia.poiesis.org/route/biome/canberra-basin-temperate-woodland> ;
+    route:nextCorridor <https://qualia.poiesis.org/entities/corridor-sturt-highway-a20> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/corridor-sturt-highway-a20> a route:HighwayCorridor ;
+    dct:title "Sturt Highway" ;
+    route:routeNumber "A20" ;
+    route:crossesBiome <https://qualia.poiesis.org/route/biome/canberra-basin-temperate-woodland> ;
+    route:nextCorridor <https://qualia.poiesis.org/entities/corridor-princes-highway-south-a1> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/corridor-princes-highway-south-a1> a route:HighwayCorridor ;
+    dct:title "Princes Highway (south)" ;
+    route:routeNumber "A1" ;
+    route:crossesBiome <https://qualia.poiesis.org/route/biome/sydney-sandstone-harbour-coast> ;
+    route:nextCorridor <https://qualia.poiesis.org/entities/corridor-maroondah-high-country-b300> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/corridor-maroondah-high-country-b300> a route:HighwayCorridor ;
+    dct:title "Maroondah Highway" ;
+    route:routeNumber "B300" ;
+    route:crossesBiome <https://qualia.poiesis.org/route/biome/snowy-high-country-alpine> ;
+    route:nextCorridor <https://qualia.poiesis.org/entities/corridor-great-ocean-road-b100> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/corridor-great-ocean-road-b100> a route:HighwayCorridor ;
+    dct:title "Great Ocean Road" ;
+    route:routeNumber "B100" ;
+    route:crossesBiome <https://qualia.poiesis.org/route/biome/nullarbor-bunda-karri-coast> ;
+    route:nextCorridor <https://qualia.poiesis.org/entities/corridor-newell-highway-a39> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/corridor-newell-highway-a39> a route:HighwayCorridor ;
+    dct:title "Newell Highway" ;
+    route:routeNumber "A39" ;
+    route:crossesBiome <https://qualia.poiesis.org/route/biome/canberra-basin-temperate-woodland> ;
+    route:nextCorridor <https://qualia.poiesis.org/entities/corridor-gwydir-highway-b76> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/corridor-gwydir-highway-b76> a route:HighwayCorridor ;
+    dct:title "Gwydir Highway" ;
+    route:routeNumber "B76" ;
+    route:crossesBiome <https://qualia.poiesis.org/route/biome/northern-rivers-caldera> ;
+    route:nextCorridor <https://qualia.poiesis.org/entities/corridor-bruxner-highway-b60> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/corridor-bruxner-highway-b60> a route:HighwayCorridor ;
+    dct:title "Bruxner Highway" ;
+    route:routeNumber "B60" ;
+    route:crossesBiome <https://qualia.poiesis.org/route/biome/northern-rivers-caldera> ;
+    route:nextCorridor <https://qualia.poiesis.org/entities/corridor-new-england-highway-a15> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/corridor-new-england-highway-a15> a route:HighwayCorridor ;
+    dct:title "New England Highway" ;
+    route:routeNumber "A15" ;
+    route:crossesBiome <https://qualia.poiesis.org/route/biome/northern-rivers-caldera> ;
+    route:nextCorridor <https://qualia.poiesis.org/entities/corridor-pacific-highway-m1> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/corridor-pacific-highway-m1> a route:HighwayCorridor ;
+    dct:title "Pacific Highway" ;
+    route:routeNumber "M1" ;
+    route:crossesBiome <https://qualia.poiesis.org/route/biome/sydney-sandstone-harbour-coast> ;
+    route:nextCorridor <https://qualia.poiesis.org/entities/corridor-sunshine-motorway-mary-valley> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/corridor-sunshine-motorway-mary-valley> a route:HighwayCorridor ;
+    dct:title "Sunshine Motorway and Mary Valley road" ;
+    route:routeNumber "M1-link" ;
+    route:crossesBiome <https://qualia.poiesis.org/route/biome/seq-noosa-wallum> ;
+    route:nextCorridor <https://qualia.poiesis.org/entities/corridor-bruce-highway-north-a1> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/corridor-bruce-highway-north-a1> a route:HighwayCorridor ;
+    dct:title "Bruce Highway (north)" ;
+    route:routeNumber "A1" ;
+    route:crossesBiome <https://qualia.poiesis.org/route/biome/seq-noosa-wallum> ;
+    route:nextCorridor <https://qualia.poiesis.org/entities/corridor-captain-cook-highway-fnq> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/corridor-captain-cook-highway-fnq> a route:HighwayCorridor ;
+    dct:title "Captain Cook Highway" ;
+    route:routeNumber "state-fnq" ;
+    route:crossesBiome <https://qualia.poiesis.org/route/biome/fnq-daintree-wet-tropics> ;
+    route:nextCorridor <https://qualia.poiesis.org/entities/corridor-eyre-highway-nullarbor-a1> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/corridor-eyre-highway-nullarbor-a1> a route:HighwayCorridor ;
+    dct:title "Eyre Highway" ;
+    route:routeNumber "A1" ;
+    route:crossesBiome <https://qualia.poiesis.org/route/biome/nullarbor-bunda-karri-coast> ;
+    route:nextCorridor <https://qualia.poiesis.org/entities/corridor-sw-wa-karri-coast-highway> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/corridor-sw-wa-karri-coast-highway> a route:HighwayCorridor ;
+    dct:title "South-west Western Australia Karri coast highway" ;
+    route:routeNumber "state-wa" ;
+    route:crossesBiome <https://qualia.poiesis.org/route/biome/nullarbor-bunda-karri-coast> ;
+    route:nextCorridor <https://qualia.poiesis.org/entities/corridor-northbourne-commonwealth-axis> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/showground-epic-canberra> a route:ShowgroundPrecinct ;
+    route:repoSlug "showground-epic-canberra" ;
+    route:servedByHighway <https://qualia.poiesis.org/entities/corridor-northbourne-commonwealth-axis> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/showground-queanbeyan> a route:ShowgroundPrecinct ;
+    route:repoSlug "showground-queanbeyan" ;
+    route:servedByHighway <https://qualia.poiesis.org/entities/corridor-kings-highway-b52> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/showground-bungendore> a route:ShowgroundPrecinct ;
+    route:repoSlug "showground-bungendore" ;
+    route:servedByHighway <https://qualia.poiesis.org/entities/corridor-kings-highway-b52> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/showground-braidwood> a route:ShowgroundPrecinct ;
+    route:repoSlug "showground-braidwood" ;
+    route:servedByHighway <https://qualia.poiesis.org/entities/corridor-kings-highway-b52> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/showground-captains-flat> a route:ShowgroundPrecinct ;
+    route:repoSlug "showground-captains-flat" ;
+    route:servedByHighway <https://qualia.poiesis.org/entities/corridor-kings-highway-b52> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/showground-yass> a route:ShowgroundPrecinct ;
+    route:repoSlug "showground-yass" ;
+    route:servedByHighway <https://qualia.poiesis.org/entities/corridor-barton-highway-a25> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/showground-tumbarumba> a route:ShowgroundPrecinct ;
+    route:repoSlug "showground-tumbarumba" ;
+    route:servedByHighway <https://qualia.poiesis.org/entities/corridor-snowy-mountains-highway-b72> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/showground-tumut> a route:ShowgroundPrecinct ;
+    route:repoSlug "showground-tumut" ;
+    route:servedByHighway <https://qualia.poiesis.org/entities/corridor-snowy-mountains-highway-b72> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/campground-talbingo-jounama> a route:ShowgroundPrecinct ;
+    route:repoSlug "campground-talbingo-jounama" ;
+    route:servedByHighway <https://qualia.poiesis.org/entities/corridor-snowy-mountains-highway-b72> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/showground-albury> a route:ShowgroundPrecinct ;
+    route:repoSlug "showground-albury" ;
+    route:servedByHighway <https://qualia.poiesis.org/entities/corridor-hume-highway-m31> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/showground-mansfield> a route:ShowgroundPrecinct ;
+    route:repoSlug "showground-mansfield" ;
+    route:servedByHighway <https://qualia.poiesis.org/entities/corridor-maroondah-high-country-b300> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/showground-moruya> a route:ShowgroundPrecinct ;
+    route:repoSlug "showground-moruya" ;
+    route:servedByHighway <https://qualia.poiesis.org/entities/corridor-princes-highway-south-a1> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/showground-eden> a route:ShowgroundPrecinct ;
+    route:repoSlug "showground-eden" ;
+    route:servedByHighway <https://qualia.poiesis.org/entities/corridor-princes-highway-south-a1> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/showground-coffs-harbour> a route:ShowgroundPrecinct ;
+    route:repoSlug "showground-coffs-harbour" ;
+    route:servedByHighway <https://qualia.poiesis.org/entities/corridor-pacific-highway-m1> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/showground-bellingen> a route:ShowgroundPrecinct ;
+    route:repoSlug "showground-bellingen" ;
+    route:servedByHighway <https://qualia.poiesis.org/entities/corridor-pacific-highway-m1> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/showground-karuah> a route:ShowgroundPrecinct ;
+    route:repoSlug "showground-karuah" ;
+    route:servedByHighway <https://qualia.poiesis.org/entities/corridor-pacific-highway-m1> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/showground-moree> a route:ShowgroundPrecinct ;
+    route:repoSlug "showground-moree" ;
+    route:servedByHighway <https://qualia.poiesis.org/entities/corridor-newell-highway-a39> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/showground-lismore> a route:ShowgroundPrecinct ;
+    route:repoSlug "showground-lismore" ;
+    route:servedByHighway <https://qualia.poiesis.org/entities/corridor-bruxner-highway-b60> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/showground-casino> a route:ShowgroundPrecinct ;
+    route:repoSlug "showground-casino" ;
+    route:servedByHighway <https://qualia.poiesis.org/entities/corridor-bruxner-highway-b60> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/showground-mullumbimby> a route:ShowgroundPrecinct ;
+    route:repoSlug "showground-mullumbimby" ;
+    route:servedByHighway <https://qualia.poiesis.org/entities/corridor-pacific-highway-m1> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/noosa-main-beach-boardwalk> a route:ShowgroundPrecinct ;
+    route:repoSlug "noosa-main-beach-boardwalk" ;
+    route:servedByHighway <https://qualia.poiesis.org/entities/corridor-sunshine-motorway-mary-valley> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/pomona-majestic-rail-precinct> a route:ShowgroundPrecinct ;
+    route:repoSlug "pomona-majestic-rail-precinct" ;
+    route:servedByHighway <https://qualia.poiesis.org/entities/corridor-sunshine-motorway-mary-valley> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/gympie-mary-valley-station-hall> a route:ShowgroundPrecinct ;
+    route:repoSlug "gympie-mary-valley-station-hall" ;
+    route:servedByHighway <https://qualia.poiesis.org/entities/corridor-bruce-highway-north-a1> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/gold-coast-southport-broadwater-pier> a route:ShowgroundPrecinct ;
+    route:repoSlug "gold-coast-southport-broadwater-pier" ;
+    route:servedByHighway <https://qualia.poiesis.org/entities/corridor-pacific-highway-m1> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/airlie-beach-lagoon-esplanade> a route:ShowgroundPrecinct ;
+    route:repoSlug "airlie-beach-lagoon-esplanade" ;
+    route:servedByHighway <https://qualia.poiesis.org/entities/corridor-bruce-highway-north-a1> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/port-douglas-rex-four-mile-lookout> a route:ShowgroundPrecinct ;
+    route:repoSlug "port-douglas-rex-four-mile-lookout" ;
+    route:servedByHighway <https://qualia.poiesis.org/entities/corridor-captain-cook-highway-fnq> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/mossman-gorge-visitor-gateway> a route:ShowgroundPrecinct ;
+    route:repoSlug "mossman-gorge-visitor-gateway" ;
+    route:servedByHighway <https://qualia.poiesis.org/entities/corridor-captain-cook-highway-fnq> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/canberra-parliament-house> a route:CivicLandmark ;
+    route:repoSlug "canberra-parliament-house" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-northbourne-commonwealth-axis> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/canberra-old-parliament-house> a route:CivicLandmark ;
+    route:repoSlug "canberra-old-parliament-house" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-northbourne-commonwealth-axis> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/aboriginal-tent-embassy-precinct> a route:CivicLandmark ;
+    route:repoSlug "aboriginal-tent-embassy-precinct" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-northbourne-commonwealth-axis> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/reconciliation-place-promenade-canberra> a route:CivicLandmark ;
+    route:repoSlug "reconciliation-place-promenade-canberra" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-northbourne-commonwealth-axis> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/federation-mall-civics-stage-canberra> a route:CivicLandmark ;
+    route:repoSlug "federation-mall-civics-stage-canberra" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-northbourne-commonwealth-axis> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/canberra-early-morning-centre> a route:CivicLandmark ;
+    route:repoSlug "canberra-early-morning-centre" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-northbourne-commonwealth-axis> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/anu-hanna-neumann-hackathon-hub> a route:CivicLandmark ;
+    route:repoSlug "anu-hanna-neumann-hackathon-hub" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-northbourne-commonwealth-axis> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/anu-kambri-cultural-pavilion> a route:CivicLandmark ;
+    route:repoSlug "anu-kambri-cultural-pavilion" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-northbourne-commonwealth-axis> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/unsw-canberra-reid-campus> a route:CivicLandmark ;
+    route:repoSlug "unsw-canberra-reid-campus" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-federal-highway-m23> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/unsw-adfa-innovation-auditorium> a route:CivicLandmark ;
+    route:repoSlug "unsw-adfa-innovation-auditorium" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-federal-highway-m23> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/national-convention-centre-canberra> a route:CivicLandmark ;
+    route:repoSlug "national-convention-centre-canberra" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-northbourne-commonwealth-axis> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/telstra-tower-black-mountain> a route:CivicLandmark ;
+    route:repoSlug "telstra-tower-black-mountain" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-barton-highway-a25> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/canberra-metro-lrv-tram> a route:CivicLandmark ;
+    route:repoSlug "canberra-metro-lrv-tram" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-northbourne-commonwealth-axis> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/canberra-metro-station-platform> a route:CivicLandmark ;
+    route:repoSlug "canberra-metro-station-platform" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-northbourne-commonwealth-axis> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/commonwealth-avenue-bridge-canberra> a route:CivicLandmark ;
+    route:repoSlug "commonwealth-avenue-bridge-canberra" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-northbourne-commonwealth-axis> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/kings-avenue-bridge-canberra> a route:CivicLandmark ;
+    route:repoSlug "kings-avenue-bridge-canberra" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-kings-highway-b52> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/national-carillon-canberra> a route:CivicLandmark ;
+    route:repoSlug "national-carillon-canberra" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-northbourne-commonwealth-axis> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/captain-cook-memorial-jet-canberra> a route:CivicLandmark ;
+    route:repoSlug "captain-cook-memorial-jet-canberra" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-northbourne-commonwealth-axis> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/canberra-garema-place-civic-pavilion> a route:CivicLandmark ;
+    route:repoSlug "canberra-garema-place-civic-pavilion" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-northbourne-commonwealth-axis> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/canberra-griffin-midrise-office-building> a route:CivicLandmark ;
+    route:repoSlug "canberra-griffin-midrise-office-building" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-northbourne-commonwealth-axis> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/melbourne-convention-exhibition-centre> a route:CivicLandmark ;
+    route:repoSlug "melbourne-convention-exhibition-centre" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-hume-highway-m31> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/state-library-victoria> a route:CivicLandmark ;
+    route:repoSlug "state-library-victoria" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-hume-highway-m31> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/rmit-swanston-academic-building> a route:CivicLandmark ;
+    route:repoSlug "rmit-swanston-academic-building" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-hume-highway-m31> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/parliament-house-victoria> a route:CivicLandmark ;
+    route:repoSlug "parliament-house-victoria" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-hume-highway-m31> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/melbourne-collins-street-heritage-building> a route:CivicLandmark ;
+    route:repoSlug "melbourne-collins-street-heritage-building" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-hume-highway-m31> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/unimelb-old-quadrangle> a route:CivicLandmark ;
+    route:repoSlug "unimelb-old-quadrangle" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-hume-highway-m31> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/unimelb-melbourne-connect> a route:CivicLandmark ;
+    route:repoSlug "unimelb-melbourne-connect" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-hume-highway-m31> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/melbourne-goods-shed-docklands> a route:CivicLandmark ;
+    route:repoSlug "melbourne-goods-shed-docklands" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-princes-highway-south-a1> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/melbourne-southbank-pedestrian-bridge> a route:CivicLandmark ;
+    route:repoSlug "melbourne-southbank-pedestrian-bridge" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-princes-highway-south-a1> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/icc-sydney-convention-centre> a route:CivicLandmark ;
+    route:repoSlug "icc-sydney-convention-centre" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-pacific-highway-m1> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/circular-quay-ferry-wharf> a route:CivicLandmark ;
+    route:repoSlug "circular-quay-ferry-wharf" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-pacific-highway-m1> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/the-rocks-sandstone-heritage-terrace> a route:CivicLandmark ;
+    route:repoSlug "the-rocks-sandstone-heritage-terrace" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-pacific-highway-m1> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/sydney-central-clocktower-concourse> a route:CivicLandmark ;
+    route:repoSlug "sydney-central-clocktower-concourse" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-pacific-highway-m1> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/uts-broadway-innovation-podium> a route:CivicLandmark ;
+    route:repoSlug "uts-broadway-innovation-podium" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-pacific-highway-m1> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/south-eveleigh-locomotive-workshop> a route:CivicLandmark ;
+    route:repoSlug "south-eveleigh-locomotive-workshop" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-pacific-highway-m1> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/usyd-main-quadrangle> a route:CivicLandmark ;
+    route:repoSlug "usyd-main-quadrangle" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-pacific-highway-m1> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/unsw-sydney-scientia-pavilion> a route:CivicLandmark ;
+    route:repoSlug "unsw-sydney-scientia-pavilion" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-pacific-highway-m1> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/brisbane-convention-exhibition-centre> a route:CivicLandmark ;
+    route:repoSlug "brisbane-convention-exhibition-centre" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-pacific-highway-m1> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/south-bank-grand-arbour-brisbane> a route:CivicLandmark ;
+    route:repoSlug "south-bank-grand-arbour-brisbane" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-pacific-highway-m1> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/qut-gardens-point-stem-hub> a route:CivicLandmark ;
+    route:repoSlug "qut-gardens-point-stem-hub" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-pacific-highway-m1> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/brisbane-tc-beirne-startup-precinct> a route:CivicLandmark ;
+    route:repoSlug "brisbane-tc-beirne-startup-precinct" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-pacific-highway-m1> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/griffith-gold-coast-knowledge-building> a route:CivicLandmark ;
+    route:repoSlug "griffith-gold-coast-knowledge-building" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-pacific-highway-m1> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/cairns-convention-centre> a route:CivicLandmark ;
+    route:repoSlug "cairns-convention-centre" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-captain-cook-highway-fnq> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/cairns-reef-fleet-terminal-wharf> a route:CivicLandmark ;
+    route:repoSlug "cairns-reef-fleet-terminal-wharf" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-captain-cook-highway-fnq> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/jcu-cairns-tropical-research-hub> a route:CivicLandmark ;
+    route:repoSlug "jcu-cairns-tropical-research-hub" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-captain-cook-highway-fnq> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/perth-convention-exhibition-centre> a route:CivicLandmark ;
+    route:repoSlug "perth-convention-exhibition-centre" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-sw-wa-karri-coast-highway> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/entities/elizabeth-quay-footbridge-perth> a route:CivicLandmark ;
+    route:repoSlug "elizabeth-quay-footbridge-perth" ;
+    route:approachedViaHighway <https://qualia.poiesis.org/entities/corridor-sw-wa-karri-coast-highway> ;
+    route:validFromYear 2013 ;
+    route:validToYear 2026 .
+
+<https://qualia.poiesis.org/story/capsule-req-civics-001> a story:StoryCapsule ;
+    story:w3cListArchiveURI <https://lists.w3.org/Archives/Public/public-webid/> ;
+    story:standardsWorkingGroup "W3C public web identity and civic web record" ;
+    story:civicsMilestone "REQ-CIVICS-001 civic versus civics" ;
+    story:epochYear 2013 ;
+    story:anchoredAtRepoSlug "canberra-parliament-house" ;
+    story:anchoredAtGtopSocket <https://qualia.poiesis.org/entities/webizen-epoch-corridor-navigator#socket-story-capsule-reader> .
+
+<https://qualia.poiesis.org/story/capsule-wayfinder-public-route> a story:StoryCapsule ;
+    story:w3cListArchiveURI <https://www.w3.org/Consortium/> ;
+    story:standardsWorkingGroup "W3C public standards consortium record" ;
+    story:civicsMilestone "Public continental route graph for the 2013 to 2026 clock" ;
+    story:epochYear 2026 ;
+    story:anchoredAtRepoSlug "webizen-epoch-corridor-navigator" ;
+    story:anchoredAtGtopSocket <https://qualia.poiesis.org/entities/webizen-epoch-corridor-navigator#socket-story-capsule-reader> .
+
+<https://qualia.poiesis.org/entities/webizen-epoch-corridor-navigator> route:indexes <https://qualia.poiesis.org/epoch/HistoricalEpochClock> ;
+    route:indexes <https://qualia.poiesis.org/entities/corridor-northbourne-commonwealth-axis> ;
+    poiesis:hasStorySocket <https://qualia.poiesis.org/entities/webizen-epoch-corridor-navigator#socket-story-capsule-reader> .

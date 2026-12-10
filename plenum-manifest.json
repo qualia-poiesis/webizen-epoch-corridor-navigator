@@ -1,0 +1,266 @@
+{
+  "schema_version": "yaml-ld-q42/v2",
+  "asset_schema": "hmc-asset-schema/v2",
+  "@id": "https://qualia.poiesis.org/entities/webizen-epoch-corridor-navigator",
+  "slug": "webizen-epoch-corridor-navigator",
+  "title": "Epoch Sundial and Continental Route Wayfinder Plinth",
+  "source_repo": "poiesis",
+  "asset_class": "prop_structure",
+  "spatial_topology": {
+    "coordinate_frame": {
+      "up": "+Y",
+      "forward": "+Z",
+      "units": "m",
+      "pivot_convention": "base_centered_ground_contact"
+    },
+    "aabb_min_m": [
+      -1.28,
+      0.0,
+      -1.28
+    ],
+    "aabb_max_m": [
+      1.3163,
+      2.26,
+      1.28
+    ],
+    "bounding_sphere_m": 1.688,
+    "streaming": {
+      "priority_weight": 0.7,
+      "hlod_mergeable": true
+    },
+    "render_profiles": {
+      "holo": {
+        "entry": "dist/webizen-epoch-corridor-navigator-pbr.10d",
+        "section": "HOLO:0x0306",
+        "harmonic_order_max": 12
+      },
+      "lod0": {
+        "entry": "dist/lods/lod0.10d",
+        "screen_px_min": 160
+      },
+      "lod1": {
+        "entry": "dist/lods/lod1.10d",
+        "screen_px_min": 64
+      },
+      "lod2": {
+        "entry": "dist/lods/lod2.10d",
+        "screen_px_min": 24
+      },
+      "impostor": {
+        "entry": "dist/lods/webizen-epoch-corridor-navigator.impo",
+        "oct_grid": [
+          8,
+          8
+        ],
+        "screen_px_min": 4
+      }
+    },
+    "collision_hulls": {
+      "simple": [
+        {
+          "shape": "box",
+          "radius_m": 0.35,
+          "half_height_m": 0.55
+        }
+      ],
+      "complex": {
+        "entry": "dist/lods/lod1.10d",
+        "purpose": [
+          "foot_trace",
+          "decal_projection"
+        ]
+      }
+    },
+    "visibility_proxies": {
+      "occlusion_blocker": "dist/lods/lod2.10d",
+      "not_applicable_reason": null,
+      "shadow_proxy": "dist/lods/lod2.10d",
+      "sdf_gi_volume": {
+        "entry": "dist/webizen-epoch-corridor-navigator-pbr.10d",
+        "section": "HOLO:0x0306"
+      }
+    }
+  },
+  "physics_matter": {
+    "dynamics": {
+      "body_type": "static",
+      "mass_kg": 1420.0,
+      "friction_static": 0.75,
+      "friction_dynamic": 0.58,
+      "restitution": 0.05
+    },
+    "surface_materials": [
+      {
+        "tag": "ecopunk:Mat_prop_structure",
+        "traction": 0.7
+      }
+    ],
+    "fracture_destructibility": {
+      "destructible": false,
+      "not_applicable_reason": "Non-violent commons preservation invariant"
+    },
+    "thermodynamics_weathering": {
+      "thermal_emission_c": 22.0,
+      "ignition_temp_c": null,
+      "wetness_porosity": 0.35,
+      "accumulation_up_mask": true
+    }
+  },
+  "kinematics_animation": {
+    "rig": {
+      "section": "SKL2",
+      "joint_count": 6,
+      "root_joint_index": 0
+    },
+    "ik_targets": [],
+    "secondary_motion": {
+      "spring_chains": [],
+      "wind_hierarchy_vcol": null
+    },
+    "state_graph": {
+      "default_clip": "dial_rotate_select_year",
+      "clips": {
+        "dial_rotate_select_year": {
+          "duration_s": 1.6,
+          "looping": true,
+          "stride_m": 0.0
+        },
+        "gnomon_meridian_track": {
+          "duration_s": 1.6,
+          "looping": true,
+          "stride_m": 0.0
+        },
+        "cradle_hinge_open_close": {
+          "duration_s": 1.6,
+          "looping": true,
+          "stride_m": 0.0
+        },
+        "meridian_glow_pulse": {
+          "duration_s": 1.6,
+          "looping": true,
+          "stride_m": 0.0
+        }
+      }
+    },
+    "not_applicable_reason": null
+  },
+  "interactions_affordances": {
+    "trigger_volumes": [
+      {
+        "id": "trigger_select_epoch_year_2013_2026",
+        "shape": "sphere",
+        "radius_m": 12.0,
+        "kind": "civic_trigger"
+      },
+      {
+        "id": "trigger_bind_era_vehicle_and_buddy",
+        "shape": "sphere",
+        "radius_m": 12.0,
+        "kind": "civic_trigger"
+      },
+      {
+        "id": "trigger_route_highway_to_showground",
+        "shape": "sphere",
+        "radius_m": 12.0,
+        "kind": "civic_trigger"
+      },
+      {
+        "id": "trigger_mount_w3c_email_story_capsule",
+        "shape": "sphere",
+        "radius_m": 12.0,
+        "kind": "civic_trigger"
+      },
+      {
+        "id": "trig_inspect_stewardship_charter",
+        "shape": "sphere",
+        "radius_m": 12.0,
+        "kind": "civic_trigger"
+      }
+    ],
+    "smart_object_slots": [
+      {
+        "affordance_iri": "poiesis:hasPlantingSocket",
+        "id": "socket_planting_aref",
+        "max_concurrent": 4
+      },
+      {
+        "affordance_iri": "poiesis:hasStockingSocket",
+        "id": "socket_stocking_aref",
+        "max_concurrent": 2
+      },
+      {
+        "affordance_iri": "story:StoryCapsule",
+        "id": "socket_story_capsule_reader",
+        "max_concurrent": 1
+      },
+      {
+        "affordance_iri": "epoch:HistoricalEpochClock",
+        "id": "socket_epoch_dial",
+        "max_concurrent": 1
+      },
+      {
+        "affordance_iri": "route:HighwayCorridor",
+        "id": "socket_route_table",
+        "max_concurrent": 1
+      },
+      {
+        "affordance_iri": "made:CompassGnomon",
+        "id": "socket_gnomon",
+        "max_concurrent": 1
+      }
+    ],
+    "state_machine": {
+      "script_abi": "vibe:0.1/actuation-scalar",
+      "controller": "source/actuation.vibe",
+      "trust_principal": "PermissiveCommons"
+    },
+    "navigation_markup": {
+      "navmesh_carve": "dynamic_obstacle",
+      "traversal_cost_multiplier": 1.0
+    },
+    "eont_section": "EONT:SectionType=17"
+  },
+  "sensory_spectral_acoustic": {
+    "surface_optical": {
+      "albedo": "dist/webizen-epoch-corridor-navigator-albedo.png",
+      "normal": "dist/webizen-epoch-corridor-navigator-normal.png",
+      "orm": "dist/webizen-epoch-corridor-navigator-orm.png"
+    },
+    "acoustic_profile": {
+      "cues": [
+        {
+          "id": "cue.brass_chime",
+          "entry": "dist/webizen-epoch-corridor-navigator-cue.qac",
+          "loudness_db_1m": 62.0
+        }
+      ]
+    },
+    "non_visual_stimuli": {
+      "emf_entry": "dist/webizen-epoch-corridor-navigator-field.emf",
+      "m64_entry": "dist/webizen-epoch-corridor-navigator-material.m64"
+    }
+  },
+  "persistence_provenance": {
+    "serialization": {
+      "delta_fields": [
+        "world_pos64",
+        "yaw_rad",
+        "state_id"
+      ],
+      "dirty_bit_mask_bits": 16
+    },
+    "provenance_rights": {
+      "creator": "Timothy Charles Holborn",
+      "license_spdx": "CC-BY-NC-ND-4.0",
+      "human_rights_note": "UDHR Article 27(2) and ICESCR Article 15(1)(c); Permissive Commons"
+    },
+    "historical_epoch_clock": {
+      "valid_from_year": 2013,
+      "valid_to_year": 2026
+    },
+    "inventory_yield": {
+      "stowable": false,
+      "inspection_lore_q42": "dist/artefact.q42"
+    }
+  }
+}

@@ -1,0 +1,96 @@
+import "vibe:0.1/math" as math;
+requires [capability("capability.invoke")];
+
+// webizen-epoch-corridor-navigator runtime actuation. Hooks: on_spawn, on_tick, on_trigger, on_macro, summarize_observation.
+// Temporal year selection and Story Capsule socket dispatch. Public fleet slots only.
+
+pure fn clamp(x: f64, lo: f64, hi: f64) -> f64 {
+    if x < lo { return lo; }
+    if x > hi { return hi; }
+    return x;
+}
+
+pure fn select_epoch_year_2013_2026(year: f64) -> f64 {
+    return clamp(year, 2013.0, 2026.0);
+}
+
+pure fn bind_era_vehicle_and_buddy(year: f64) -> f64 {
+    let y = select_epoch_year_2013_2026(year);
+    if y < 2016.0 { return 1.0; }
+    if y < 2019.0 { return 2.0; }
+    if y < 2023.0 { return 3.0; }
+    return 4.0;
+}
+
+pure fn route_highway_to_showground(highway_index: f64, showground_index: f64) -> f64 {
+    return clamp(highway_index, 0.0, 21.0) * 27.0 + clamp(showground_index, 0.0, 26.0);
+}
+
+pure fn mount_w3c_email_story_capsule(epoch_year: f64, socket_index: f64) -> f64 {
+    return select_epoch_year_2013_2026(epoch_year) + clamp(socket_index, 0.0, 3.0);
+}
+
+pure fn on_spawn(terrain_y: f64, epoch_year: f64) {
+    let year = select_epoch_year_2013_2026(epoch_year);
+    return {
+        entity_iri: "https://qualia.poiesis.org/entities/webizen-epoch-corridor-navigator",
+        domain: "made_world",
+        grounded_datum_y_m: terrain_y,
+        mechanism_state: "dial_rest",
+        epoch_year: year,
+        fleet_slot: bind_era_vehicle_and_buddy(year),
+        non_violent: true
+    };
+}
+
+pure fn on_tick(speed_ms: f64, time_s: f64, load_01: f64) {
+    let two_pi = 6.283185307179586;
+    let pulse = 0.5 + 0.5 * math.sin(two_pi * 0.25 * time_s);
+    return {
+        meridian_glow: pulse,
+        dial_motion: clamp(speed_ms, 0.0, 1.0),
+        morph_active_epoch_meridian_glow: clamp(load_01, 0.0, 1.0) * pulse
+    };
+}
+
+pure fn on_trigger(trigger_id: f64, distance_m: f64) {
+    let near_gate = if distance_m < 12.0 { 1.0 } else { 0.0 };
+    let year = select_epoch_year_2013_2026(2013.0 + trigger_id);
+    let fleet_slot = bind_era_vehicle_and_buddy(year);
+    let route_code = route_highway_to_showground(trigger_id, 0.0);
+    let capsule_code = mount_w3c_email_story_capsule(year, trigger_id);
+    return {
+        trigger_id: trigger_id,
+        proximity: near_gate,
+        epoch_year: year,
+        fleet_slot: fleet_slot,
+        route_code: route_code,
+        capsule_code: capsule_code,
+        named_triggers: "trigger_select_epoch_year_2013_2026 trigger_bind_era_vehicle_and_buddy trigger_route_highway_to_showground trigger_mount_w3c_email_story_capsule trig_inspect_stewardship_charter",
+        non_violent: true
+    };
+}
+
+pure fn on_macro(macro_id: f64, daylight_01: f64) {
+    return {
+        macro_id: macro_id,
+        brass_chime: 1.0 - clamp(daylight_01, 0.0, 1.0),
+        epoch_blend: clamp(daylight_01, 0.0, 1.0)
+    };
+}
+
+pure fn summarize_observation(load_01: f64, visitors: f64) {
+    return {
+        entity_iri: "https://qualia.poiesis.org/entities/webizen-epoch-corridor-navigator",
+        asset_class: "prop_structure",
+        load_01: clamp(load_01, 0.0, 1.0),
+        visitor_count: visitors,
+        summary: "webizen-epoch-corridor-navigator plinth at y=0; year dial, fleet bind, route code, and story capsule socket"
+    };
+}
+
+let sample_spawn = on_spawn(0.0, 2019.0);
+let sample_tick = on_tick(0.0, 1.0, 0.4);
+let sample_trigger = on_trigger(3.0, 6.0);
+let sample_macro = on_macro(1.0, 0.3);
+let sample_summary = summarize_observation(0.4, 2.0);

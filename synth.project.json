@@ -1,0 +1,11 @@
+{
+  "schema": "synth.project/v2",
+  "name": "webizen-epoch-corridor-navigator",
+  "domain": "made_world",
+  "work_packet": "TP-06",
+  "entity_iri": "https://qualia.poiesis.org/entities/webizen-epoch-corridor-navigator",
+  "entry_source": "source/webizen-epoch-corridor-navigator.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}

@@ -1,0 +1,14 @@
+{
+  "schema": "ecopunk.model-completion-claims/v1",
+  "subject_id": "urn:qualia:asset:webizen-epoch-corridor-navigator",
+  "work_packet": "TP-06",
+  "enforcement_mode": "advisory",
+  "human_review_status": "unreviewed_publish_as_is",
+  "promoted_by_did": null,
+  "non_violent": true,
+  "open_obligations": [
+    "Human visual review of previews remains open.",
+    "No natural-person identifier is asserted by this scaffold."
+  ],
+  "title": "Epoch Sundial and Continental Route Wayfinder Plinth"
+}
